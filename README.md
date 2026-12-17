@@ -16,4 +16,4 @@ Self-taught: I started learning to code in 2021, and now I ship real products wi
 - **MNMuslim**: a directory of Muslim businesses, services and events in Minnesota (retired)
 
 ### Follow along
-[byhamdi.com](https://byhamdi.com) · [YouTube](https://www.youtube.com/@HamdiMohamudOfficial) · [Twitter](https://x.com/hamdimahmuud) · [Blog](https://hamdimohamud.com) · [Free AI Opportunities Board](https://ai.hamdim.workers.dev)
+[byhamdi.com](https://byhamdi.com) · [YouTube](https://www.youtube.com/@HamdiMohamudOfficial) · [Twitter](https://x.com/hamdimahmuud) · [Free AI Opportunities Board](https://ai.hamdim.workers.dev)
