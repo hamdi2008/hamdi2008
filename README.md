@@ -1,6 +1,6 @@
 # Hi, I'm Hamdi 👋🏾
 
-I build useful things with AI and share how I do it, in public, from Minnesota.
+I build useful things with AI and share how I do it, in public.
 Self-taught: I started learning to code in 2021, and now I ship real products with AI.
 
 ### What I'm building
