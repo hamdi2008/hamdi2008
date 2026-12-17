@@ -3,11 +3,11 @@
 I build useful things with AI and share how I do it, in public.
 Self-taught: I started learning to code in 2021, and now I ship real products with AI.
 
-### What I'm building
+### Active products (live, still improving)
 - **[MNHalal](https://mnhalal.com)**: find halal restaurants, markets and caterers across Minnesota
 - **[Life in Views](https://lifeinviews.com)**: a personal system to plan your life and track what matters
 
-### Also built (live, finished)
+### Also built (complete, still live)
 - **[MN Somalis](https://mnsomalis.com)**: who Somali Minnesotans are, the facts from public data. Free for the community
 - **[Spelling App](https://hamdi2008.github.io/spelling-app/)**: ten words a day, read aloud. Built start to finish on YouTube; I still use it every day
 
