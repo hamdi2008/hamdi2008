@@ -5,6 +5,7 @@ Self-taught: I started learning to code in 2021, and now I ship real products wi
 
 ### Active products (live, still improving)
 - **[MNMuslim](https://mnmuslim.com)**: find what you need as a Muslim in Minnesota, near you: halal food, masajid, events, classes, shops, ways to help, and a Ramadan calendar
+- **[Hilal Season](https://hamdi2008.github.io/ramadan-season/)**: prepare for Ramadan in Rajab and Sha'ban, give it your best, and keep what you built after Eid. Also an [iPhone app](https://apps.apple.com/us/app/hilal-season/id6849745682)
 - **[MNHalal](https://mnhalal.com)**: find halal restaurants, markets and caterers across Minnesota
 - **[Life in Views](https://lifeinviews.com)**: a personal system to plan your life and track what matters
 
